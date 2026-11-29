@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi there! 👋 I'm Madhushri
 
-<!--
-**Madhushriprabakaran/Madhushriprabakaran** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Third-Year Computer Science and Engineering Student
 
-Here are some ideas to get you started:
+I'm an aspiring Software Engineer passionate about learning new technologies and building practical solutions to real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Currently pursuing Computer Science and Engineering.
+- 💻 Interested in Artificial Intelligence, Web Development and Software Development.
+
+- 🔭 Working on a Sentinel-2 B8A Image Super-Resolution project.
+- 🎯 Goal: To become a skilled Software Engineer and continuously improve my technical skills.
+
+## 🛠️ Technical Skills
+
+- **Programming Languages:** Python, C
+- **Database:** SQL
+- **Tools:** GitHub, VS Code
+
+
+## 📚 Currently Learning
+
+- Python Programming
+- Data Structures and Algorithms
+- SQL and Database Management
+- Artificial Intelligence and Machine Learning
+- Web Development
+
+## 🎯 My Goals
+
+- Strengthen my programming and problem-solving skills.
+- Build practical projects.
+- Explore new technologies.
+- Contribute to open-source projects.
+- Grow as a Software Engineer.
+
+## 📫 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/madhushri-prabakaran-03580332a
+
+---
+
+⭐ *Learning today, building tomorrow!*
