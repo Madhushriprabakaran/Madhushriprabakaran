@@ -16,6 +16,14 @@ I'm an aspiring Software Engineer passionate about learning new technologies and
 - **Database:** SQL
 - **Tools:** GitHub, VS Code
 
+## 🚀 Featured Project
+
+**Personal Expense Tracker**
+
+Developed and deployed a full-stack web application using HTML, CSS, JavaScript, Python, FastAPI, and Neon PostgreSQL. It supports secure user authentication, individual expense management, monthly budgets, and expense tracking.
+
+🌐 [Live Website](https://personal-expense-tracker-1kba.onrender.com/app) | 💻 [GitHub Repository](https://github.com/Madhushriprabakaran/Personal-Expense-Tracker)
+
 
 ## 📚 Currently Learning
 
